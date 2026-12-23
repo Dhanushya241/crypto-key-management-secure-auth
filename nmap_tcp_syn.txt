@@ -1,0 +1,16 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-23 17:29 UTC
+Nmap scan report for localhost (127.0.0.1)
+Host is up, received user-set (0.0000030s latency).
+Not shown: 65526 closed tcp ports (reset)
+PORT      STATE SERVICE       REASON
+5901/tcp  open  vnc-1         syn-ack ttl 127
+8328/tcp  open  unknown       syn-ack ttl 127
+8330/tcp  open  unknown       syn-ack ttl 127
+8340/tcp  open  unknown       syn-ack ttl 127
+8350/tcp  open  unknown       syn-ack ttl 127
+9222/tcp  open  teamcoherence syn-ack ttl 127
+9330/tcp  open  unknown       syn-ack ttl 127
+19780/tcp open  unknown       syn-ack ttl 127
+49983/tcp open  unknown       syn-ack ttl 127
+
+Nmap done: 1 IP address (1 host up) scanned in 0.62 seconds

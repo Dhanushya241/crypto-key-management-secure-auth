@@ -1,0 +1,21 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-23 17:29 UTC
+Nmap scan report for localhost (127.0.0.1)
+Host is up, received user-set (0.000048s latency).
+
+PORT      STATE SERVICE       REASON
+5901/tcp  open  vnc-1         syn-ack ttl 127
+8328/tcp  open  unknown       syn-ack ttl 127
+8330/tcp  open  unknown       syn-ack ttl 127
+8340/tcp  open  unknown       syn-ack ttl 127
+8350/tcp  open  unknown       syn-ack ttl 127
+9222/tcp  open  teamcoherence syn-ack ttl 127
+9330/tcp  open  unknown       syn-ack ttl 127
+19780/tcp open  unknown       syn-ack ttl 127
+49983/tcp open  unknown       syn-ack ttl 127
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Aggressive OS guesses: Linux 2.6.32 (93%), Linux 3.1 (91%), Linux 3.2 (91%), AXIS 210A or 211 Network Camera (Linux 2.6.17) (91%), Linux 3.7 - 3.11 (90%), Linux 3.8 - 3.9 (90%), Linux 5.0 - 5.7 (90%), ASUS RT-N56U WAP (Linux 3.4) (89%), Linux 3.16 (89%), Linux 3.8 - 4.14 (89%)
+No exact OS matches for host (test conditions non-ideal).
+Network Distance: 0 hops
+
+OS detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 3.66 seconds

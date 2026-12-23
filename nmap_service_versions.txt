@@ -1,0 +1,75 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-23 17:29 UTC
+Nmap scan report for localhost (127.0.0.1)
+Host is up, received user-set (0.0000030s latency).
+Not shown: 65526 closed tcp ports (reset)
+PORT      STATE SERVICE        REASON          VERSION
+5901/tcp  open  http           syn-ack ttl 127 Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+8328/tcp  open  unknown        syn-ack ttl 127
+8330/tcp  open  unknown        syn-ack ttl 127
+8340/tcp  open  http           syn-ack ttl 127 Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+8350/tcp  open  http           syn-ack ttl 127 Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+9222/tcp  open  teamcoherence? syn-ack ttl 127
+9330/tcp  open  http           syn-ack ttl 127 Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+19780/tcp open  http           syn-ack ttl 127 Golang net/http server (Go-IPFS json-rpc or InfluxDB API)
+49983/tcp open  unknown        syn-ack ttl 127
+3 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port8328-TCP:V=7.94SVN%I=2%D=12/23%Time=6B2C04E7%P=aarch64-unknown-linu
+SF:x-gnu%r(GenericLines,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-
+SF:Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n40
+SF:0\x20Bad\x20Request")%r(GetRequest,580,"HTTP/1\.0\x20200\x20OK\r\nCache
+SF:-Control:\x20no-store\r\nContent-Type:\x20text/html;\x20charset=utf-8\r
+SF:\nX-Content-Type-Options:\x20nosniff\r\nX-Manus-Preview-Placeholder:\x2
+SF:01\r\nDate:\x20Wed,\x2023\x20Dec\x202026\x2017:29:11\x20GMT\r\nContent-
+SF:Length:\x201200\r\n\r\n<!DOCTYPE\x20html>\n<html\x20lang=\"en\">\n<head
+SF:>\n<meta\x20charset=\"utf-8\">\n<meta\x20name=\"viewport\"\x20content=\
+SF:"width=device-width,\x20initial-scale=1\">\n<meta\x20http-equiv=\"refre
+SF:sh\"\x20content=\"3\">\n<title>Setting\x20up\x20your\x20project</title>
+SF:\n<style>\n\x20\x20html,\x20body\x20{\x20height:\x20100%;\x20margin:\x2
+SF:00;\x20}\n\x20\x20body\x20{\n\x20\x20\x20\x20display:\x20flex;\x20align
+SF:-items:\x20center;\x20justify-content:\x20center;\n\x20\x20\x20\x20font
+SF:-family:\x20-apple-system,\x20BlinkMacSystemFont,\x20\"Segoe\x20UI\",\x
+SF:20Roboto,\x20Helvetica,\x20Arial,\x20sans-serif;\n\x20\x20\x20\x20backg
+SF:round:\x20#fafafa;\x20color:\x20#333;\n\x20\x20}\n\x20\x20@media\x20\(p
+SF:refers-color-scheme:\x20dark\)\x20{\n\x20\x20\x20\x20body\x20{\x20backg
+SF:round:\x20#1a1a1a;\x20color:\x20#ddd;\x20}\n\x20\x20}\n\x20\x20main\x20
+SF:{\x20text-align:\x20center;\x20padding:\x202rem;\x20}\n\x20\x20\.spinne
+SF:r\x20{\n\x20\x20\x20\x20width:\x202rem;\x20height:\x202rem;\x20margin:\
+SF:x200\x20auto\x201\.25rem;\n\x20\x20\x20\x20bord")%r(SSLSessionReq,67,"H
+SF:TTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/plain;\x20ch
+SF:arset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x20Request")%r(TL
+SF:SSessionReq,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x20
+SF:text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\
+SF:x20Request");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port8330-TCP:V=7.94SVN%I=2%D=12/23%Time=6B2C04E7%P=aarch64-unknown-linu
+SF:x-gnu%r(GenericLines,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-
+SF:Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n40
+SF:0\x20Bad\x20Request")%r(GetRequest,EF,"HTTP/1\.0\x20401\x20Unauthorized
+SF:\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nX-Content-Type-Opt
+SF:ions:\x20nosniff\r\nX-Disk-Pressure-Warning:\x20false\r\nX-Memory-Press
+SF:ure-Warning:\x20false\r\nDate:\x20Wed,\x2023\x20Dec\x202026\x2017:29:11
+SF:\x20GMT\r\nContent-Length:\x2013\r\n\r\nUnauthorized\n")%r(SSLSessionRe
+SF:q,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Type:\x20text/plain
+SF:;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\x20Bad\x20Request
+SF:")%r(TLSSessionReq,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent-Ty
+SF:pe:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n400\
+SF:x20Bad\x20Request");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port49983-TCP:V=7.94SVN%I=2%D=12/23%Time=6B2C04E7%P=aarch64-unknown-lin
+SF:ux-gnu%r(GenericLines,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nContent
+SF:-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r\n4
+SF:00\x20Bad\x20Request")%r(GetRequest,126,"HTTP/1\.0\x20401\x20Unauthoriz
+SF:ed\r\nContent-Type:\x20application/json;\x20charset=utf-8\r\nVary:\x20O
+SF:rigin\r\nX-Content-Type-Options:\x20nosniff\r\nDate:\x20Wed,\x2023\x20D
+SF:ec\x202026\x2017:29:11\x20GMT\r\nContent-Length:\x20113\r\n\r\n{\"code\
+SF:":401,\"message\":\"unauthorized\x20access,\x20please\x20provide\x20a\x
+SF:20valid\x20access\x20token\x20or\x20method\x20signing\x20if\x20supporte
+SF:d\"}\n")%r(SSLSessionReq,67,"HTTP/1\.1\x20400\x20Bad\x20Request\r\nCont
+SF:ent-Type:\x20text/plain;\x20charset=utf-8\r\nConnection:\x20close\r\n\r
+SF:\n400\x20Bad\x20Request")%r(TLSSessionReq,67,"HTTP/1\.1\x20400\x20Bad\x
+SF:20Request\r\nContent-Type:\x20text/plain;\x20charset=utf-8\r\nConnectio
+SF:n:\x20close\r\n\r\n400\x20Bad\x20Request");
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 6.97 seconds

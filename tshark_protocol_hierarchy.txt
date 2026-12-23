@@ -1,0 +1,13 @@
+
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+eth                                      frames:12 bytes:1111
+  ip                                     frames:12 bytes:1111
+    tcp                                  frames:12 bytes:1111
+      http                               frames:1 bytes:218
+      tcp.segments                       frames:1 bytes:66
+        http                             frames:1 bytes:66
+          data-text-lines                frames:1 bytes:66
+===================================================================

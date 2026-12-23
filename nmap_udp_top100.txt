@@ -1,0 +1,7 @@
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-12-23 17:29 UTC
+Nmap scan report for localhost (127.0.0.1)
+Host is up, received user-set (0.0000040s latency).
+All 100 scanned ports on localhost (127.0.0.1) are in ignored states.
+Not shown: 100 closed udp ports (port-unreach)
+
+Nmap done: 1 IP address (1 host up) scanned in 0.22 seconds
