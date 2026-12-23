@@ -44,3 +44,9 @@ The demos print generated values and are safe to run locally. They do not use a 
 - Examples return transport-safe base64. Decode only at the trust boundary and validate lengths before decrypting.
 
 See [`SECURITY.md`](SECURITY.md) for key storage, rotation, incident response, and deployment guidance.
+
+## Comprehensive VAPT capstone
+
+This repository also contains the executive-ready **[VAPT report](VAPT_REPORT.pdf)** and its **[Markdown source](VAPT_REPORT.md)**. The assessment synthesizes authorized loopback network reconnaissance, service exposure review, controlled TShark/Wireshark packet capture, CVSS 3.1 scoring, OWASP mapping, remediation timelines, developer/sysadmin patch guidance, and retest criteria.
+
+The reproducible raw outputs, rendered evidence figures, and controlled synthetic-credential PCAP are in [`evidence/`](evidence/). The target boundary was `127.0.0.1`; no external systems were scanned, and the captured credential was synthetic.

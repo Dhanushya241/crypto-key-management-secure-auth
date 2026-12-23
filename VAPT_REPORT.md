@@ -127,11 +127,11 @@ High findings require a named owner, a dated mitigation plan, and a retest befor
 
 A controlled HTTP request contained `Authorization: Basic`. The packet was decoded by TShark and exposed the synthetic test identity. The transport was plain HTTP, so the Base64 representation did not provide confidentiality.
 
-![TShark credential evidence](evidence/fig_tshark_credentials.png)
+![TShark credential evidence](fig_tshark_credentials.png)
 
 The capture contained 12 IPv4/TCP frames. The HTTP request and reassembled response were visible in the protocol hierarchy.
 
-![TShark protocol hierarchy](evidence/fig_tshark_protocols.png)
+![TShark protocol hierarchy](fig_tshark_protocols.png)
 
 ## Impact
 
@@ -155,9 +155,9 @@ Disable credential-bearing plaintext listeners or restrict them to loopback. Rem
 
 The full TCP SYN scan found eight open listeners. Port 9222 was labeled by Nmap as `teamcoherence?`, which may represent a debugging or control interface. Port 8328 returned a preview/setup page fingerprint. Ports 8330 and 49983 returned `401 Unauthorized` responses, showing management-style behavior.
 
-![TCP SYN evidence](evidence/fig_nmap_tcp.png)
+![TCP SYN evidence](fig_nmap_tcp.png)
 
-![Service and version evidence](evidence/fig_nmap_service.png)
+![Service and version evidence](fig_nmap_service.png)
 
 ## Impact
 
@@ -372,7 +372,7 @@ nmap -O -T3 -Pn --osscan-guess --reason -p 8328,8330,8340,8350,8350,9222,9330,19
 
 The full raw outputs are in `evidence/nmap_tcp_syn.txt`, `evidence/nmap_udp_top100.txt`, `evidence/nmap_service_versions.txt`, and `evidence/nmap_os_detection.txt`.
 
-![UDP and OS evidence](evidence/fig_nmap_udp_os.png)
+![UDP and OS evidence](fig_nmap_udp_os.png)
 
 <div style="page-break-after: always;"></div>
 
