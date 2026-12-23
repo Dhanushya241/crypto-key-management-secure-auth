@@ -49,4 +49,4 @@ See [`SECURITY.md`](SECURITY.md) for key storage, rotation, incident response, a
 
 This repository also contains the executive-ready **[VAPT report](VAPT_REPORT.pdf)** and its **[Markdown source](VAPT_REPORT.md)**. The assessment synthesizes authorized loopback network reconnaissance, service exposure review, controlled TShark/Wireshark packet capture, CVSS 3.1 scoring, OWASP mapping, remediation timelines, developer/sysadmin patch guidance, and retest criteria.
 
-The reproducible raw outputs, rendered evidence figures, and controlled synthetic-credential PCAP are in [`evidence/`](evidence/). The target boundary was `127.0.0.1`; no external systems were scanned, and the captured credential was synthetic.
+The reproducible raw outputs, rendered evidence figures, and controlled synthetic-credential PCAP are included in the repository root alongside the report. The target boundary was `127.0.0.1`; no external systems were scanned, and the captured credential was synthetic.
