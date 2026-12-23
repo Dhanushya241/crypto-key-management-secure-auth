@@ -1,0 +1,1 @@
+{"name":"crypto-key-management-secure-auth","version":"1.0.0","private":false,"description":"Educational AES-256-GCM, RSA-PSS, HMAC, and bcrypt utilities for Python and Node.js","scripts":{"test":"node --test node_crypto/crypto_utils.test.js"},"dependencies":{"bcryptjs":"^2.4.3"},"engines":{"node":">=18"}}
