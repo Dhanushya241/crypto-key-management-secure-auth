@@ -1,0 +1,2 @@
+HTTP 201 Created
+{"status":"success","data":{"username":"","role":"customer","deluxeToken":"","lastLoginIp":"0.0.0.0","profileImage":"/assets/public/images/uploads/default.svg","isActive":true,"id":26,"email":"vapt-user-2026@example.test","updatedAt":"2026-12-23T18:17:40.332Z","createdAt":"2026-12-23T18:17:40.332Z","deletedAt":null}}

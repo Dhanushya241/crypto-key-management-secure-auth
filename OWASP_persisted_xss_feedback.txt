@@ -1,0 +1,2 @@
+HTTP 201 Created
+{"status":"success","data":{"id":9,"comment":"<iframe src=\"javascript:alert(`xss`)\" >","rating":3,"updatedAt":"2026-12-23T18:18:42.572Z","createdAt":"2026-12-23T18:18:42.572Z","UserId":null}}

@@ -1,0 +1,2 @@
+HTTP 200 OK
+{"authentication":{"token":"<REDACTED_SYNTHETIC_JWT>","bid":6,"umail":"vapt-user-2026@example.test"}}

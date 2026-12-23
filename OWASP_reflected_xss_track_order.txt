@@ -1,0 +1,2 @@
+URL: /rest/track-order/<iframe src="javascript:alert(`xss`)">
+InvalidURL('URL can\'t contain control characters. \'/rest/track-order/<iframe src="javascript:alert(`xss`)">\' (found at least \' \')')
